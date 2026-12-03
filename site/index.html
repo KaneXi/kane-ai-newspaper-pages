@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="企业层面更像是在围绕 Copilot、云与安全落地做产品和合作调整，而不是出现新的大规模采购或全面扩张证据。">
-  <title>KANE AI Newspaper - 2026-12-02</title>
+  <meta name="description" content="对企业最直接的信号是：当前可用的 AI 系统需要显式治理层，不能只看准确率。应优先投入到评测协议、上下文传递、权限与攻击面隔离、日志/财务/仿真等高价值垂直场景的可靠性校验，以及推理成本与延迟的在线控制。">
+  <title>KANE AI Newspaper - 2026-12-03</title>
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="alternate" hreflang="en" href="en/index.html">
   <script defer src="assets/language.js"></script>
@@ -24,17 +24,17 @@
     <article class="edition-page">
       <header class="edition-hero">
         <div>
-          <p class="issue-label">2026-12-02</p>
+          <p class="issue-label">2026-12-03</p>
           <h1>早间 AI 情报</h1>
           <p class="field-label">核心判断</p>
-          <blockquote>这组证据更像是几个相互独立的局部动作：GitHub 在收缩一项 Copilot 预览能力，OpenAI 通过 AWS 强化企业落地，学术/研究侧则分别推进生物医药模型和开放式 agent。</blockquote>
+          <blockquote>版面核心不是单点模型能力跃迁，而是“可靠性基础设施”开始成形：评测、校验、控制、删记忆、接口设计、安全面和成本外部性都在被系统化拆解。</blockquote>
         </div>
-        <p class="edition-meta"><span>发布时间</span><strong>06:49</strong></p>
+        <p class="edition-meta"><span>发布时间</span><strong>10:54</strong></p>
       </header>
       
     <aside class="landscape" aria-labelledby="landscape-title">
       <h2 id="landscape-title">今日脉络</h2>
-      <p>本期主线是“产品与合作落地”强于“平台级突破”，并伴随少量研究型模型与 agent 进展。</p>
+      <p>从能力炫技转向可靠性工程：让模型看对、做对、删对、评对、算对、并在成本受控下稳定运行。</p>
     </aside>
       
     <section class="section updates" id="updates" aria-labelledby="updates-title">
@@ -42,33 +42,25 @@
       <div class="updates-grid">
         <article class="update">
           <div class="update-content">
-            <p class="story-label">Test / AI Models</p>
-            <h3><a href="https://openai.com/index/openai-aws-reinvent-2026" rel="noopener noreferrer">OpenAI and AWS expand partnership at re:Invent</a></h3>
-            <p class="story-summary">OpenAI 与 AWS 扩大合作，以帮助企业加强网络防御并把 AI 推向生产环境。</p>
-            <p class="source-line">OpenAI News</p>
+            <p class="story-label">Test / Research Papers</p>
+            <h3><a href="https://arxiv.org/abs/2612.04288v1" rel="noopener noreferrer">PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale</a></h3>
+            <p class="story-summary">PENNe 是一个面向 biomolecular scale 的 machine-learned interatomic potential，能以远低于 QM 的计算成本预测能量与力，并扩展到约 100,000 原子。</p>
+            <p class="source-line">arXiv AI Research</p>
           </div>
         </article>
         <article class="update">
           <div class="update-content">
-            <p class="story-label">Watch / AI Tools</p>
-            <h3><a href="https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/" rel="noopener noreferrer">Targeted organization model rules are closing down</a></h3>
-            <p class="story-summary">GitHub 结束 Copilot Business 和 Copilot Enterprise 的 targeted organization model rules 预览支持。</p>
-            <p class="source-line">GitHub Copilot Changelog</p>
-          </div>
-        </article>
-        <article class="update">
-          <div class="update-content">
-            <p class="story-label">Watch / AI Models</p>
-            <h3><a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/" rel="noopener noreferrer">CellGemma: Predicting cell responses to help accelerate cancer research</a></h3>
-            <p class="story-summary">CellGemma 是一个用于预测细胞反应以支持癌症研究的模型。</p>
-            <p class="source-line">Google DeepMind Blog</p>
+            <p class="story-label">Test / Research Papers</p>
+            <h3><a href="https://arxiv.org/abs/2612.04258v1" rel="noopener noreferrer">Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU</a></h3>
+            <p class="story-summary">Superlog Photon 1.0 是用于日志异常检测的 CPU-first 模型，在未见系统和在线反馈设置下实现极低延迟、很高 F1，并大幅减少送审调用。</p>
+            <p class="source-line">arXiv AI Research</p>
           </div>
         </article></div>
     </section>
       
     <section class="section actions" aria-labelledby="actions-title">
       <h2 id="actions-title">行动建议</h2>
-      <div class="action-list"><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：双方是否披露更多企业客户、区域覆盖或安全产品集成细节。</p></article><article class="action"><strong>观察清单</strong><p>继续观察，暂不采用。关注点：该能力是否被替代为正式版或迁移到其他管理方式。</p></article></div>
+      <div class="action-list"><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：其在更多体系、动力学稳定性和工业模拟流程中的验证。</p></article><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：其是否在更多生产日志类型、更多语言/模板与更严格的在线约束下复现。</p></article></div>
     </section>
     </article></main>
   <footer class="site-footer">
