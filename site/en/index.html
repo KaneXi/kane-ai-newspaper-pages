@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="It is recommended to treat this as a low-risk engineering fix, worth watching but not as a positive signal at the product or market level.">
-  <title>KANE AI Newspaper - 2026-12-06</title>
+  <meta name="description" content="This issue is almost dominated by enterprise AI engineering content from the AWS ecosystem. The core signal is not a new model launch, but a systematic filling out of the stack around agent platforms, governance, identity, caching, observability, batch processing, and migration toolchains. Overall, the market is shifting from proof of concept to controlled deployment and scaled operations, but the innovation is showing up more in product packaging and architecture integration than in breakthroughs at the model layer. On the open-source side, there is only one patch-level update, indicating the editorial focus is clearly on cloud vendor solution stacks.">
+  <title>KANE AI Newspaper - 2026-12-07</title>
   <link rel="stylesheet" href="../assets/styles.css">
   <link rel="alternate" hreflang="zh" href="../index.html">
   <script defer src="../assets/language.js"></script>
@@ -24,17 +24,17 @@
     <article class="edition-page">
       <header class="edition-hero">
         <div>
-          <p class="issue-label">2026-12-06</p>
+          <p class="issue-label">2026-12-07</p>
           <h1>Morning AI Briefing</h1>
           <p class="field-label">Key assessment</p>
-          <blockquote>This evidence shows a vLLM-related engineering fix and merge, with the core being a correction to the Qwen3-30B KV Connector path issue under XPU/CI.</blockquote>
+          <blockquote>This is a typical signal of a platform consolidation: vendors are packaging the authentication, permissions, memory, auditing, caching, batch processing, and monitoring needed for agent production into a reusable framework.</blockquote>
         </div>
-        <p class="edition-meta"><span>Published</span><strong>16:18</strong></p>
+        <p class="edition-meta"><span>Published</span><strong>21:59</strong></p>
       </header>
       
     <aside class="landscape" aria-labelledby="landscape-title">
       <h2 id="landscape-title">Today&#x27;s context</h2>
-      <p>Inference path fix for XPU and CI scenarios.</p>
+      <p>AWS is pushing agent productionization, governance, and scaling with a bundle of Bedrock AgentCore, Quick, SageMaker, and surrounding services.</p>
     </aside>
       
     <section class="section updates" id="updates" aria-labelledby="updates-title">
@@ -42,17 +42,25 @@
       <div class="updates-grid">
         <article class="update">
           <div class="update-content">
-            <p class="story-label">Watch / Open Source AI</p>
-            <h3><a href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2" rel="noopener noreferrer">v0.35.0rc2: \[XPU\]\[CI\]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)</a></h3>
-            <p class="story-summary">This record is a fix for XPU/CI in v0.35.0rc2, addressing the Qwen3-30B and V1 KV Connector path issue.</p>
-            <p class="source-line">vLLM Releases</p>
+            <p class="story-label">Test / Enterprise AI</p>
+            <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/" rel="noopener noreferrer">How Commonwealth Bank of Australia built agentic data lineage</a></h3>
+            <p class="story-summary">Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ on Amazon Bedrock AgentCore and Amazon Neptune Analytics to answer questions about data assets in natural language and simulate downstream impacts, claiming it cuts impact analysis time by more than 50%.</p>
+            <p class="source-line">AWS Machine Learning Blog</p>
+          </div>
+        </article>
+        <article class="update">
+          <div class="update-content">
+            <p class="story-label">Test / Enterprise AI</p>
+            <h3><a href="https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/" rel="noopener noreferrer">Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore</a></h3>
+            <p class="story-summary">Nasuni&#x27;s AI Activate uses Amazon Bedrock AgentCore to host MCP servers, giving AI agents governed access to file data based on existing permissions, without copying data or changing the governance model.</p>
+            <p class="source-line">AWS Machine Learning Blog</p>
           </div>
         </article></div>
     </section>
       
     <section class="section actions" aria-labelledby="actions-title">
       <h2 id="actions-title">Recommended actions</h2>
-      <div class="action-list"><article class="action"><strong>Watch list</strong><p>Continue monitoring; do not adopt for now. Focus: whether there are more similar hardware path fixes or related regression test additions.</p></article></div>
+      <div class="action-list"><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: scalability across more complex data domains, permission isolation, and audit trails.</p></article><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: whether it supports more complex permission inheritance, auditing, and cross-region deployment.</p></article></div>
     </section>
     </article></main>
   <footer class="site-footer">
