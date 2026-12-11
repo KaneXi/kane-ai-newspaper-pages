@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="本期最强信号不是单个模型发布，而是 AI 正在进入“Agent 系统工程”阶段：办公、支付、研究、机器人、长上下文、记忆、审计、压缩和量化都在同一条产业链上同时推进。企业若要跟进，重点不应放在追逐单点 benchmark，而应优先布局可审计工作流、RAG 安全、Agent 记忆与评测、以及低成本推理与部署。">
-  <title>KANE AI Newspaper - 2026-12-10</title>
+  <meta name="description" content="本版面呈现出三条主线：一是 agent / tool-calling / governance 继续产品化，尤其集中在 GitHub Copilot 与 AWS Bedrock AgentCore 周边；二是研究侧明显偏向“agent 失败、验证、评测、修复、训练效率”这类可落地问题，而非纯粹能力炫技；三是 open source / model ecosystem 仍在持续补链，但证据多为标题级，整体可见度弱于 enterprise 与 tool 产品化。版面情绪偏稳中加速，重点不是单点突破，而是基础设施、评测与治理的密集迭代。">
+  <title>KANE AI Newspaper - 2026-12-11</title>
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="alternate" hreflang="en" href="en/index.html">
   <script defer src="assets/language.js"></script>
@@ -24,17 +24,17 @@
     <article class="edition-page">
       <header class="edition-hero">
         <div>
-          <p class="issue-label">2026-12-10</p>
+          <p class="issue-label">2026-12-11</p>
           <h1>早间 AI 情报</h1>
           <p class="field-label">核心判断</p>
-          <blockquote>这期内容说明市场重心已从“模型能力展示”转为“把模型变成可控的生产系统”。</blockquote>
+          <blockquote>这期版面最重要的不是某个单项能力跃迁，而是 AI 产业重心继续从“模型发布”迁移到“系统可用性”。</blockquote>
         </div>
-        <p class="edition-meta"><span>发布时间</span><strong>02:57</strong></p>
+        <p class="edition-meta"><span>发布时间</span><strong>01:38</strong></p>
       </header>
       
     <aside class="landscape" aria-labelledby="landscape-title">
       <h2 id="landscape-title">今日脉络</h2>
-      <p>本期核心主题是“Agent 化基础设施加速落地”：一边是 GitHub Copilot、Amazon Bedrock AgentCore、AWS 实时推理等产品化进展，另一边是大量关于多模态、机器人、长上下文、RAG 安全、联邦/压缩/量化与测试时训练的研究，整体显示 AI 正从单点模型能力竞争转向可部署、可审计、可组合的系统竞争。</p>
+      <p>agent 系统的可靠性工程化：验证、治理、修复、评测与成本控制。</p>
     </aside>
       
     <section class="section updates" id="updates" aria-labelledby="updates-title">
@@ -42,33 +42,33 @@
       <div class="updates-grid">
         <article class="update">
           <div class="update-content">
-            <p class="story-label">Test / Enterprise AI</p>
-            <h3><a href="https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/" rel="noopener noreferrer">Enable safe agentic payments through your agent with AgentCore payments</a></h3>
-            <p class="story-summary">Amazon Bedrock AgentCore payments 提供 agentic checkout 能力，支持通过一个 API 连接 Stripe、PayPal 和 Amazon Pay，并包含买方审批、签名授权和可观测性。</p>
-            <p class="source-line">AWS Machine Learning Blog</p>
+            <p class="story-label">Test / AI Tools</p>
+            <h3><a href="https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/" rel="noopener noreferrer">Programmatic tool calling in GitHub Copilot</a></h3>
+            <p class="story-summary">GitHub Copilot CLI、Copilot app、VS Code 和 Copilot SDK 现已可选择启用 programmatic tool calling，且处于 public preview。</p>
+            <p class="source-line">GitHub Copilot Changelog</p>
           </div>
         </article>
         <article class="update">
           <div class="update-content">
             <p class="story-label">Test / Enterprise AI</p>
-            <h3><a href="https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/" rel="noopener noreferrer">AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay</a></h3>
-            <p class="story-summary">AgentCore payments 现在支持 agentic commerce，商家可以构建在聊天窗口内完成销售的购物代理，并接入 Stripe、PayPal 与 Amazon Pay，且买家每次收费都需要批准。</p>
+            <h3><a href="https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/" rel="noopener noreferrer">Track agent failures with continuous insights in Amazon Bedrock AgentCore</a></h3>
+            <p class="story-summary">Amazon Bedrock AgentCore 新增 continuous insights，用于持续追踪反复出现的 agent failure，把失败归类为带稳定 ID 的 insight，便于判断 prompt、tool 或 model 改动是否修复问题。</p>
             <p class="source-line">AWS Machine Learning Blog</p>
           </div>
         </article>
         <article class="update">
           <div class="update-content">
-            <p class="story-label">Test / AI Models</p>
-            <h3><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use" rel="noopener noreferrer">How much water and electricity does AI use?</a></h3>
-            <p class="story-summary">一项新研究估算 ChatGPT 和 Codex 查询所消耗的能源、水和排放，并讨论其方法和局限。</p>
-            <p class="source-line">OpenAI News</p>
+            <p class="story-label">Test / Research Papers</p>
+            <h3><a href="https://arxiv.org/abs/2612.17319v1" rel="noopener noreferrer">On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models</a></h3>
+            <p class="story-summary">该研究分析 on-policy self-distillation 在 reasoning models 中为何会出现 thinking collapse：当 privileged context 越强或越接近模型自身 rollout 时，学生会过度缩短推理并在复杂任务上退化，同时还可能继承教师对恶意上下文的信任。</p>
+            <p class="source-line">arXiv AI Research</p>
           </div>
         </article></div>
     </section>
       
     <section class="section actions" aria-labelledby="actions-title">
       <h2 id="actions-title">行动建议</h2>
-      <div class="action-list"><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：企业是否会采用该支付链路，以及风控、授权和审计接口是否足够成熟。</p></article><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：商家是否开始将结算、订单和客服流程与该能力整合。</p></article></div>
+      <div class="action-list"><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：其权限模型、可调用工具白名单、失败回滚机制和企业治理能力是否完善。</p></article><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：是否继续扩展到自动根因归类、回归测试生成和上线门禁。</p></article></div>
     </section>
     </article></main>
   <footer class="site-footer">
