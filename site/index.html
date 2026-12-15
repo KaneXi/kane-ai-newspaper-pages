@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="本期未发现符合筛选条件且具有战略意义的 AI 更新。">
-  <title>KANE AI Newspaper - 2026-12-14</title>
+  <meta name="description" content="对管理层最重要的信号不是单点 SOTA，而是“agent 基础设施化”已经成型：工具发现、缓存/批处理、执行恢复、监控、记忆维护、风控与 provenance tracing 都在变成产品化模块。企业落地的瓶颈正从模型能力本身，转向运行时工程、治理和度量。">
+  <title>KANE AI Newspaper - 2026-12-15</title>
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="alternate" hreflang="en" href="en/index.html">
   <script defer src="assets/language.js"></script>
@@ -24,27 +24,51 @@
     <article class="edition-page">
       <header class="edition-hero">
         <div>
-          <p class="issue-label">2026-12-14</p>
+          <p class="issue-label">2026-12-15</p>
           <h1>早间 AI 情报</h1>
           <p class="field-label">核心判断</p>
-          <blockquote>维持观察，不根据空样本推断市场方向。</blockquote>
+          <blockquote>这期不是“新模型很多”，而是“agent 作为系统”成为核心投资对象。</blockquote>
         </div>
-        <p class="edition-meta"><span>发布时间</span><strong>03:19</strong></p>
+        <p class="edition-meta"><span>发布时间</span><strong>05:51</strong></p>
       </header>
       
     <aside class="landscape" aria-labelledby="landscape-title">
       <h2 id="landscape-title">今日脉络</h2>
-      <p>有效样本不足</p>
+      <p>版面主轴是：LLM/agent 系统正在从静态问答走向可执行、可恢复、可治理的长期交互系统；同时，评测方法正在同步升级以暴露隐藏失败，而不是只看最终准确率。</p>
     </aside>
       
     <section class="section updates" id="updates" aria-labelledby="updates-title">
       <h2 id="updates-title">重要更新</h2>
-      <p class="empty-state">本期没有发现符合筛选标准的重大 AI 更新。</p>
+      <div class="updates-grid">
+        <article class="update">
+          <div class="update-content">
+            <p class="story-label">Watch / AI Models</p>
+            <h3><a href="https://openai.com/index/preserving-human-understanding" rel="noopener noreferrer">Preserving human understanding in the age of superintelligence</a></h3>
+            <p class="story-summary">该条目传达的是 OpenAI 关于保持 AI 研究受人类方向约束、避免追求完全递归自我改进的战略表态。它更像治理与路线宣示，而非模型能力更新。</p>
+            <p class="source-line">OpenAI News</p>
+          </div>
+        </article>
+        <article class="update">
+          <div class="update-content">
+            <p class="story-label">Test / Research Papers</p>
+            <h3><a href="https://arxiv.org/abs/2612.22935v1" rel="noopener noreferrer">BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching</a></h3>
+            <p class="story-summary">BigRabbit 面向本地 MoE 服务，在消费者 GPU 上通过动态右尺寸 batching、性能模型和在线学习，把 batch size 维持在最优区间，并用虚拟内存池在请求状态和 expert cache 间调度内存。结果显示其吞吐和延迟显著优于现有开源基线。</p>
+            <p class="source-line">arXiv AI Research</p>
+          </div>
+        </article>
+        <article class="update">
+          <div class="update-content">
+            <p class="story-label">Test / Research Papers</p>
+            <h3><a href="https://arxiv.org/abs/2612.22802v1" rel="noopener noreferrer">KV-Cheese: Proactive Learned KV Eviction for Long-Horizon Agents</a></h3>
+            <p class="story-summary">KV-CHEESE 针对长程工具使用 agent 的上下文缓存膨胀问题，提出主动 learned KV eviction 和轻量 serving runtime，在大幅减少 KV 占用的同时保持任务成功率并提升吞吐。</p>
+            <p class="source-line">arXiv AI Research</p>
+          </div>
+        </article></div>
     </section>
       
     <section class="section actions" aria-labelledby="actions-title">
       <h2 id="actions-title">行动建议</h2>
-      <p class="empty-state">本期没有需要立即执行的行动，继续观察即可。</p>
+      <div class="action-list"><article class="action"><strong>观察清单</strong><p>继续观察，暂不采用。关注点：其后续产品与研究路线是否真正体现这一边界承诺。</p></article><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：值得看它是否能扩展到更多 MoE 架构、更多 GPU 组合，以及是否能形成通用 serving 层。</p></article></div>
     </section>
     </article></main>
   <footer class="site-footer">
