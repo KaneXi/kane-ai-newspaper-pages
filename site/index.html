@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="企业与平台正在把 AI 从“回答问题”推进到“代执行任务”和“代完成流程”，并同步加强审计、权限、记忆和安全边界。">
-  <title>KANE AI Newspaper - 2026-12-17</title>
+  <meta name="description" content="管理层应把注意力放在 AI 运维、权限治理、缓存与推理成本、以及 agent 安全评测上，而不是追逐单一模型发布。当前最强信号是：AI 基础设施和企业流程集成正在成为主战场。">
+  <title>KANE AI Newspaper - 2026-12-18</title>
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="alternate" hreflang="en" href="en/index.html">
   <script defer src="assets/language.js"></script>
@@ -24,17 +24,17 @@
     <article class="edition-page">
       <header class="edition-hero">
         <div>
-          <p class="issue-label">2026-12-17</p>
+          <p class="issue-label">2026-12-18</p>
           <h1>早间 AI 情报</h1>
           <p class="field-label">核心判断</p>
-          <blockquote>这是一个“从模型能力到系统可信度”的转折版面。</blockquote>
+          <blockquote>本版面显示 AI 正从“能力展示”转向“系统治理与效率工程”：一边是 GitHub、Amazon 等平台继续补齐 Copilot、MCP、SageMaker、推理路由和监控能力，另一边是研究侧集中爆发于 agent、world model、评测与压缩/缓存/优化等基础问题。</blockquote>
         </div>
-        <p class="edition-meta"><span>发布时间</span><strong>13:28</strong></p>
+        <p class="edition-meta"><span>发布时间</span><strong>13:10</strong></p>
       </header>
       
     <aside class="landscape" aria-labelledby="landscape-title">
       <h2 id="landscape-title">今日脉络</h2>
-      <p>agent 化、评测基准化、以及“可控/可验证”的模型行为成为主轴。</p>
+      <p>AI 正在进入“工程化治理与 agent 系统化”的阶段：平台能力、效率优化、安全评测和多模态交互共同构成主线。</p>
     </aside>
       
     <section class="section updates" id="updates" aria-labelledby="updates-title">
@@ -42,25 +42,25 @@
       <div class="updates-grid">
         <article class="update">
           <div class="update-content">
-            <p class="story-label">Test / AI Tools</p>
-            <h3><a href="https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/" rel="noopener noreferrer">GitHub Copilot is now generally available in Xcode</a></h3>
-            <p class="story-summary">GitHub Copilot 在 Xcode 中正式 GA，用户无需安装测试版 Xcode 即可在内置编码助手中使用 Copilot 的 agentic coding 能力。</p>
-            <p class="source-line">GitHub Copilot Changelog</p>
+            <p class="story-label">Watch / AI Models</p>
+            <h3><a href="https://openai.com/index/introducing-gpt-live-1-2" rel="noopener noreferrer">Introducing GPT-Live-1.2 with full-duplex video</a></h3>
+            <p class="story-summary">OpenAI 发布 GPT-Live-1.2，将 full-duplex video 引入 ChatGPT 和 OpenAI API，使模型能够在你共享画面时同时实时听和回应。</p>
+            <p class="source-line">OpenAI News</p>
           </div>
         </article>
         <article class="update">
           <div class="update-content">
             <p class="story-label">Test / Research Papers</p>
-            <h3><a href="https://arxiv.org/abs/2612.27086v1" rel="noopener noreferrer">BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI</a></h3>
-            <p class="story-summary">BrainTRACE v2 评估脑 MRI 的临床阅读与 longitudinal reports，并提出 BrainReader 代理框架；结果显示仅靠 3D 与通用代码能力不足，而专项工具显著提升表现。</p>
+            <h3><a href="https://arxiv.org/abs/2612.29390v1" rel="noopener noreferrer">Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving</a></h3>
+            <p class="story-summary">该研究分析 LLM agent serving 中的 prefix-cache thrashing，证明在 FCFS 调度下系统稳定阈值等于 all-miss capacity，并提出 admission control 来避免崩溃。</p>
             <p class="source-line">arXiv AI Research</p>
           </div>
         </article>
         <article class="update">
           <div class="update-content">
             <p class="story-label">Test / Research Papers</p>
-            <h3><a href="https://arxiv.org/abs/2612.27067v1" rel="noopener noreferrer">MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning</a></h3>
-            <p class="story-summary">MolmoWeb2 是一组 fully open 的视觉 web agents，强调 RL、训练细节公开和安全分析，并在多个 web benchmark 上接近或达到强闭源系统。</p>
+            <h3><a href="https://arxiv.org/abs/2612.29384v1" rel="noopener noreferrer">Self-Induced Livelock in LLM Agent Harnesses</a></h3>
+            <p class="story-summary">该研究描述了 LLM agent harness 中因压缩和摘要导致的 self-induced livelock，并提出监控策略来检测和阻断循环。</p>
             <p class="source-line">arXiv AI Research</p>
           </div>
         </article></div>
@@ -68,7 +68,7 @@
       
     <section class="section actions" aria-labelledby="actions-title">
       <h2 id="actions-title">行动建议</h2>
-      <div class="action-list"><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：是否继续扩展到更多 IDE 版本、团队治理和企业策略控制。</p></article><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：benchmark 发布后是否推动临床影像 agent 的标准化评估。</p></article></div>
+      <div class="action-list"><article class="action"><strong>观察清单</strong><p>继续观察，暂不采用。关注点：延迟、可控性、隐私边界和开发者 API 的稳定性，以及该能力是否能真正落入生产级场景。</p></article><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：是否会被纳入主流 serving 框架的 admission control 和负载均衡策略。</p></article></div>
     </section>
     </article></main>
   <footer class="site-footer">
