@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="管理层应把注意力放在 AI 运维、权限治理、缓存与推理成本、以及 agent 安全评测上，而不是追逐单一模型发布。当前最强信号是：AI 基础设施和企业流程集成正在成为主战场。">
-  <title>KANE AI Newspaper - 2026-12-18</title>
+  <meta name="description" content="本期信号集中在三条主线：其一，AI 助手/代理能力继续向生产环境渗透，GitHub Copilot、Ollama 与 OpenAI 相关更新都在强化工具调用、浏览器代理、移动端策略和安全扫描；其二，企业侧开始把 AI 从“能用”推进到“可控、可计量、可部署”，Amazon Bedrock 与 SageMaker 的更新分别指向模型上架、推理目标量化和代理成本可观测；其三，模型端仍在扩展交互模态与代理行为控制，但更多体现为产品化和基础设施化，而不是全新范式突破。">
+  <title>KANE AI Newspaper - 2026-12-19</title>
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="alternate" hreflang="en" href="en/index.html">
   <script defer src="assets/language.js"></script>
@@ -24,17 +24,17 @@
     <article class="edition-page">
       <header class="edition-hero">
         <div>
-          <p class="issue-label">2026-12-18</p>
+          <p class="issue-label">2026-12-19</p>
           <h1>早间 AI 情报</h1>
           <p class="field-label">核心判断</p>
-          <blockquote>本版面显示 AI 正从“能力展示”转向“系统治理与效率工程”：一边是 GitHub、Amazon 等平台继续补齐 Copilot、MCP、SageMaker、推理路由和监控能力，另一边是研究侧集中爆发于 agent、world model、评测与压缩/缓存/优化等基础问题。</blockquote>
+          <blockquote>这组消息的核心不是某个模型“更聪明”，而是 AI 进入企业和开发者工作流后，控制面正在快速补齐：权限、成本、可观测性、策略分层、风险扫描和工具调用稳定性都在被产品化。</blockquote>
         </div>
-        <p class="edition-meta"><span>发布时间</span><strong>13:10</strong></p>
+        <p class="edition-meta"><span>发布时间</span><strong>12:39</strong></p>
       </header>
       
     <aside class="landscape" aria-labelledby="landscape-title">
       <h2 id="landscape-title">今日脉络</h2>
-      <p>AI 正在进入“工程化治理与 agent 系统化”的阶段：平台能力、效率优化、安全评测和多模态交互共同构成主线。</p>
+      <p>AI 代理化进入“治理与基础设施”阶段</p>
     </aside>
       
     <section class="section updates" id="updates" aria-labelledby="updates-title">
@@ -42,33 +42,33 @@
       <div class="updates-grid">
         <article class="update">
           <div class="update-content">
-            <p class="story-label">Watch / AI Models</p>
+            <p class="story-label">Test / Enterprise AI</p>
+            <h3><a href="https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/" rel="noopener noreferrer">Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore</a></h3>
+            <p class="story-summary">Amazon Bedrock AgentCore Observability 增加了代理级成本可见性，可将估算成本归因到 agent、session、trace 和 span，并支持 CloudWatch 成本告警与任务成功率结合的效率评分。</p>
+            <p class="source-line">AWS Machine Learning Blog</p>
+          </div>
+        </article>
+        <article class="update">
+          <div class="update-content">
+            <p class="story-label">Test / AI Models</p>
             <h3><a href="https://openai.com/index/introducing-gpt-live-1-2" rel="noopener noreferrer">Introducing GPT-Live-1.2 with full-duplex video</a></h3>
-            <p class="story-summary">OpenAI 发布 GPT-Live-1.2，将 full-duplex video 引入 ChatGPT 和 OpenAI API，使模型能够在你共享画面时同时实时听和回应。</p>
+            <p class="story-summary">GPT-Live-1.2 为 ChatGPT 和 OpenAI API 带来了 full-duplex video，能够在用户分享画面的同时实时听取并回应。</p>
             <p class="source-line">OpenAI News</p>
           </div>
         </article>
         <article class="update">
           <div class="update-content">
-            <p class="story-label">Test / Research Papers</p>
-            <h3><a href="https://arxiv.org/abs/2612.29390v1" rel="noopener noreferrer">Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving</a></h3>
-            <p class="story-summary">该研究分析 LLM agent serving 中的 prefix-cache thrashing，证明在 FCFS 调度下系统稳定阈值等于 all-miss capacity，并提出 admission control 来避免崩溃。</p>
-            <p class="source-line">arXiv AI Research</p>
-          </div>
-        </article>
-        <article class="update">
-          <div class="update-content">
-            <p class="story-label">Test / Research Papers</p>
-            <h3><a href="https://arxiv.org/abs/2612.29384v1" rel="noopener noreferrer">Self-Induced Livelock in LLM Agent Harnesses</a></h3>
-            <p class="story-summary">该研究描述了 LLM agent harness 中因压缩和摘要导致的 self-induced livelock，并提出监控策略来检测和阻断循环。</p>
-            <p class="source-line">arXiv AI Research</p>
+            <p class="story-label">Test / AI Tools</p>
+            <h3><a href="https://github.com/ollama/ollama/releases/tag/v0.40.24" rel="noopener noreferrer">Ollama v0.40.24</a></h3>
+            <p class="story-summary">Ollama v0.40.24 新增对 MolmoWeb2 的本地支持。MolmoWeb2 是 Ai2 的 open browser agents 家族，可在本地通过浏览器扩展执行网页任务；本次版本还改进了 tool calling、Qwen 兼容性、崩溃修复和内存跟踪。</p>
+            <p class="source-line">Ollama Releases</p>
           </div>
         </article></div>
     </section>
       
     <section class="section actions" aria-labelledby="actions-title">
       <h2 id="actions-title">行动建议</h2>
-      <div class="action-list"><article class="action"><strong>观察清单</strong><p>继续观察，暂不采用。关注点：延迟、可控性、隐私边界和开发者 API 的稳定性，以及该能力是否能真正落入生产级场景。</p></article><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：是否会被纳入主流 serving 框架的 admission control 和负载均衡策略。</p></article></div>
+      <div class="action-list"><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：是否会进一步提供更细粒度的成本分摊、不同代理策略的对比基准以及与治理工具的联动。</p></article><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：延迟、隐私控制、API 可用性以及是否会成为更广泛多模态产品的标准能力。</p></article></div>
     </section>
     </article></main>
   <footer class="site-footer">

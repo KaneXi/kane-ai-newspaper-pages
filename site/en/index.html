@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="Management should focus on AI operations, access governance, caching and inference costs, and agent safety evaluation, rather than chasing a single model release. The strongest signal now is that AI infrastructure and enterprise process integration are becoming the main battleground.">
-  <title>KANE AI Newspaper - 2026-12-18</title>
+  <meta name="description" content="This issue&#x27;s signals center on three main themes: first, AI assistant/agent capabilities continue to move into production environments, with updates from GitHub Copilot, Ollama, and OpenAI all strengthening tool calling, browser agents, mobile strategies, and security scanning; second, the enterprise side is starting to push AI from &quot;usable&quot; to &quot;controllable, measurable, and deployable,&quot; with Amazon Bedrock and SageMaker updates pointing to model publishing, quantified inference targets, and observable agent costs; third, model-side capabilities are still expanding interaction modalities and agent behavior control, but this is showing up more as productization and infrastructure than as a new paradigm breakthrough.">
+  <title>KANE AI Newspaper - 2026-12-19</title>
   <link rel="stylesheet" href="../assets/styles.css">
   <link rel="alternate" hreflang="zh" href="../index.html">
   <script defer src="../assets/language.js"></script>
@@ -24,17 +24,17 @@
     <article class="edition-page">
       <header class="edition-hero">
         <div>
-          <p class="issue-label">2026-12-18</p>
+          <p class="issue-label">2026-12-19</p>
           <h1>Morning AI Briefing</h1>
           <p class="field-label">Key assessment</p>
-          <blockquote>This page shows AI shifting from “capability demos” to “system governance and efficiency engineering”: on one side, platforms such as GitHub and Amazon continue filling out Copilot, MCP, SageMaker, inference routing, and monitoring capabilities; on the other, research is surging around agent, world model, evaluation, and foundational issues such as compression, caching, and optimization.</blockquote>
+          <blockquote>The core message in this set of news is not that any model is &quot;smarter,&quot; but that once AI enters enterprise and developer workflows, the control plane is being filled in quickly: permissions, costs, observability, policy layering, risk scanning, and tool-calling stability are all being productized.</blockquote>
         </div>
-        <p class="edition-meta"><span>Published</span><strong>13:10</strong></p>
+        <p class="edition-meta"><span>Published</span><strong>12:39</strong></p>
       </header>
       
     <aside class="landscape" aria-labelledby="landscape-title">
       <h2 id="landscape-title">Today&#x27;s context</h2>
-      <p>AI is entering a phase of “engineered governance and agent systematization”: platform capabilities, efficiency optimization, safety evaluation, and multimodal interaction together form the main thread.</p>
+      <p>AI agentization enters the &quot;governance and infrastructure&quot; stage</p>
     </aside>
       
     <section class="section updates" id="updates" aria-labelledby="updates-title">
@@ -42,33 +42,33 @@
       <div class="updates-grid">
         <article class="update">
           <div class="update-content">
-            <p class="story-label">Watch / AI Models</p>
+            <p class="story-label">Test / Enterprise AI</p>
+            <h3><a href="https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/" rel="noopener noreferrer">Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore</a></h3>
+            <p class="story-summary">Amazon Bedrock AgentCore Observability adds agent-level cost visibility, can attribute estimated costs to agents, sessions, traces, and spans, and supports an efficiency score that combines CloudWatch cost alerts with task success rates.</p>
+            <p class="source-line">AWS Machine Learning Blog</p>
+          </div>
+        </article>
+        <article class="update">
+          <div class="update-content">
+            <p class="story-label">Test / AI Models</p>
             <h3><a href="https://openai.com/index/introducing-gpt-live-1-2" rel="noopener noreferrer">Introducing GPT-Live-1.2 with full-duplex video</a></h3>
-            <p class="story-summary">OpenAI has released GPT-Live-1.2, bringing full-duplex video to ChatGPT and the OpenAI API, allowing the model to listen and respond in real time while you share your screen.</p>
+            <p class="story-summary">GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API, allowing it to listen and respond in real time while the user shares their screen.</p>
             <p class="source-line">OpenAI News</p>
           </div>
         </article>
         <article class="update">
           <div class="update-content">
-            <p class="story-label">Test / Research Papers</p>
-            <h3><a href="https://arxiv.org/abs/2612.29390v1" rel="noopener noreferrer">Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving</a></h3>
-            <p class="story-summary">This study analyzes prefix-cache thrashing in LLM agent serving, proves that under FCFS scheduling the system stability threshold equals all-miss capacity, and proposes admission control to avoid collapse.</p>
-            <p class="source-line">arXiv AI Research</p>
-          </div>
-        </article>
-        <article class="update">
-          <div class="update-content">
-            <p class="story-label">Test / Research Papers</p>
-            <h3><a href="https://arxiv.org/abs/2612.29384v1" rel="noopener noreferrer">Self-Induced Livelock in LLM Agent Harnesses</a></h3>
-            <p class="story-summary">This study describes self-induced livelock in an LLM agent harness caused by compression and summarization, and proposes monitoring strategies to detect and block loops.</p>
-            <p class="source-line">arXiv AI Research</p>
+            <p class="story-label">Test / AI Tools</p>
+            <h3><a href="https://github.com/ollama/ollama/releases/tag/v0.40.24" rel="noopener noreferrer">Ollama v0.40.24</a></h3>
+            <p class="story-summary">Ollama v0.40.24 adds local support for MolmoWeb2. MolmoWeb2 is part of Ai2&#x27;s family of open browser agents and can perform web tasks locally through a browser extension; this release also improves tool calling, Qwen compatibility, crash fixes, and memory tracking.</p>
+            <p class="source-line">Ollama Releases</p>
           </div>
         </article></div>
     </section>
       
     <section class="section actions" aria-labelledby="actions-title">
       <h2 id="actions-title">Recommended actions</h2>
-      <div class="action-list"><article class="action"><strong>Watch list</strong><p>Continue observing, do not adopt for now. Key points: latency, controllability, privacy boundaries, and the stability of the developer API, as well as whether this capability can truly reach production-grade scenarios.</p></article><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: whether it will be incorporated into admission control and load-balancing strategies in mainstream serving frameworks.</p></article></div>
+      <div class="action-list"><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: whether it further provides more fine-grained cost allocation, comparative benchmarks across different agent strategies, and integration with governance tools.</p></article><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: latency, privacy controls, API availability, and whether it becomes a standard capability for broader multimodal products.</p></article></div>
     </section>
     </article></main>
   <footer class="site-footer">
