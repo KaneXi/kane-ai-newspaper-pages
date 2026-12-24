@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="Management should focus on the agent evaluation closed loop, use of production traces, memory and caching costs, permission/security guardrails, and vertical-domain model adaptation; this issue’s signals suggest that competitive advantage is more likely to come from system integration and operational efficiency than from simply switching to a larger model.">
-  <title>KANE AI Newspaper - 2026-12-23</title>
+  <meta name="description" content="The signal for management is clear: if investing in AI, prioritize &#x27;controllable agents + verifiable workflows + production-grade integration&#x27; rather than simply chasing larger general-purpose models. The most worth watching are safety guardrails, session orchestration, enterprise code editing, cost governance, and auditable evaluation systems; these are moving from research topics to product requirements.">
+  <title>KANE AI Newspaper - 2026-12-24</title>
   <link rel="stylesheet" href="../assets/styles.css">
   <link rel="alternate" hreflang="zh" href="../index.html">
   <script defer src="../assets/language.js"></script>
@@ -24,17 +24,17 @@
     <article class="edition-page">
       <header class="edition-hero">
         <div>
-          <p class="issue-label">2026-12-23</p>
+          <p class="issue-label">2026-12-24</p>
           <h1>Morning AI Briefing</h1>
           <p class="field-label">Key assessment</p>
-          <blockquote>This is an issue centered on “turning AI into a controllable system”: on the enterprise side, it is doing trace-driven optimization, semantic caching, agent memory, KV handoff, policy validation, and security fixes; on the research side, it is filling gaps in long context, planning, credit assignment, world models, and evaluation methods.</blockquote>
+          <blockquote>This section shows the industry has entered the &#x27;pre-scaling era of agents&#x27;: research is no longer asking only whether models can do tasks, but whether they can do them in real environments continuously, controllably, at low cost, and with few errors.</blockquote>
         </div>
-        <p class="edition-meta"><span>Published</span><strong>14:37</strong></p>
+        <p class="edition-meta"><span>Published</span><strong>18:18</strong></p>
       </header>
       
     <aside class="landscape" aria-labelledby="landscape-title">
       <h2 id="landscape-title">Today&#x27;s context</h2>
-      <p>Agent system engineering: a deployable AI agent stack centered on trace, memory, policy, security, caching, and planning.</p>
+      <p>This issue is strongest on &#x27;agents and evaluation benchmarks,&#x27; covering web agents, coding agents, LLM serving, RL/safety control, and a range of verifiable training and evaluation frameworks; it also includes a batch of foundational papers on model architecture, memory, merging, stability, and accuracy/forgetting.</p>
     </aside>
       
     <section class="section updates" id="updates" aria-labelledby="updates-title">
@@ -42,33 +42,25 @@
       <div class="updates-grid">
         <article class="update">
           <div class="update-content">
-            <p class="story-label">Test / Enterprise AI</p>
-            <h3><a href="https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/" rel="noopener noreferrer">Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI</a></h3>
-            <p class="story-summary">Zuora used production traces for agentic RL optimization, switched its on-call incident-triage agent from Claude Sonnet 4.5 to Qwen3.6-27B, and combined Amazon Bedrock AgentCore with Amazon SageMaker AI for multi-round reinforcement learning. Without any manually labeled data, it raised P2 incident recall from 45.3% to 93.3%.</p>
-            <p class="source-line">AWS Machine Learning Blog</p>
+            <p class="story-label">Test / Research Papers</p>
+            <h3><a href="https://arxiv.org/abs/2612.39703v1" rel="noopener noreferrer">EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback</a></h3>
+            <p class="story-summary">EditRL adapts coding agents to proprietary codebase editing tasks through static analysis and execution feedback, increasing the share of edits that pass both static and dynamic checks.</p>
+            <p class="source-line">arXiv AI Research</p>
           </div>
         </article>
         <article class="update">
           <div class="update-content">
-            <p class="story-label">Test / AI Models</p>
-            <h3><a href="https://openai.com/index/chatgpt-financial-services-updates" rel="noopener noreferrer">The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</a></h3>
-            <p class="story-summary">This item introduces a new version of ChatGPT for financial services, combined with GPT-6.3 Astra, enhancing financial reasoning, financial retrieval, company screening tools, and financial data coverage.</p>
-            <p class="source-line">OpenAI News</p>
-          </div>
-        </article>
-        <article class="update">
-          <div class="update-content">
-            <p class="story-label">Test / Enterprise AI</p>
-            <h3><a href="https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/" rel="noopener noreferrer">From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock</a></h3>
-            <p class="story-summary">Nice One built Arabic-language semantic search on Amazon Bedrock and Amazon OpenSearch Service, replacing keyword search with intent-aware semantic retrieval.</p>
-            <p class="source-line">AWS Machine Learning Blog</p>
+            <p class="story-label">Test / Research Papers</p>
+            <h3><a href="https://arxiv.org/abs/2612.39625v1" rel="noopener noreferrer">Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence</a></h3>
+            <p class="story-summary">Agent-Venus proposes an MoE agent family that balances capability and safety, improving safety boundaries and task performance through recursive self-improvement, counterfactual control, and multi-stage post-training.</p>
+            <p class="source-line">arXiv AI Research</p>
           </div>
         </article></div>
     </section>
       
     <section class="section actions" aria-labelledby="actions-title">
       <h2 id="actions-title">Recommended actions</h2>
-      <div class="action-list"><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: whether the method can be replicated to more high-risk business workflows, and whether it can consistently avoid distribution shift, overfitting to shadow traffic, and rising false recall.</p></article><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: its explainability in regulated environments, hallucination control, and tool-calling boundaries, as well as whether it brings measurable substitution of industry workflows.</p></article></div>
+      <div class="action-list"><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: whether the method can be incorporated into enterprises&#x27; routine training/fine-tuning workflows for code agents.</p></article><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: whether its safety metrics can hold up in external environments and real-world tasks.</p></article></div>
     </section>
     </article></main>
   <footer class="site-footer">
