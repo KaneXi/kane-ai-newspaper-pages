@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="The signal for management is clear: if investing in AI, prioritize &#x27;controllable agents + verifiable workflows + production-grade integration&#x27; rather than simply chasing larger general-purpose models. The most worth watching are safety guardrails, session orchestration, enterprise code editing, cost governance, and auditable evaluation systems; these are moving from research topics to product requirements.">
-  <title>KANE AI Newspaper - 2026-12-24</title>
+  <meta name="description" content="Management should shift attention from &quot;single benchmark scores&quot; to &quot;robustness of agent pipelines, regression risk, audit coverage, and ongoing improvement gains.&quot; The strongest signal this issue is: verifiable harness improvements and safety gating are becoming high-value capabilities, while new compositional attacks and bias issues show that enterprises cannot assume component-level safety automatically yields system-level safety.">
+  <title>KANE AI Newspaper - 2026-12-25</title>
   <link rel="stylesheet" href="../assets/styles.css">
   <link rel="alternate" hreflang="zh" href="../index.html">
   <script defer src="../assets/language.js"></script>
@@ -24,17 +24,17 @@
     <article class="edition-page">
       <header class="edition-hero">
         <div>
-          <p class="issue-label">2026-12-24</p>
+          <p class="issue-label">2026-12-25</p>
           <h1>Morning AI Briefing</h1>
           <p class="field-label">Key assessment</p>
-          <blockquote>This section shows the industry has entered the &#x27;pre-scaling era of agents&#x27;: research is no longer asking only whether models can do tasks, but whether they can do them in real environments continuously, controllably, at low cost, and with few errors.</blockquote>
+          <blockquote>This issue is not just about model performance leaderboard gains, but shows the AI industry entering a stage of &quot;systems stack competition&quot;: whoever can combine models, tools, memory, verification, budgets, and safety policies into a sustainably running agent is closer to a deployable product.</blockquote>
         </div>
-        <p class="edition-meta"><span>Published</span><strong>18:18</strong></p>
+        <p class="edition-meta"><span>Published</span><strong>14:20</strong></p>
       </header>
       
     <aside class="landscape" aria-labelledby="landscape-title">
       <h2 id="landscape-title">Today&#x27;s context</h2>
-      <p>This issue is strongest on &#x27;agents and evaluation benchmarks,&#x27; covering web agents, coding agents, LLM serving, RL/safety control, and a range of verifiable training and evaluation frameworks; it also includes a batch of foundational papers on model architecture, memory, merging, stability, and accuracy/forgetting.</p>
+      <p>Agent harness engineering, recursive self-improvement, efficient long-context inference, and verifiable systems for robotics, clinical, financial, and security use cases.</p>
     </aside>
       
     <section class="section updates" id="updates" aria-labelledby="updates-title">
@@ -42,17 +42,25 @@
       <div class="updates-grid">
         <article class="update">
           <div class="update-content">
+            <p class="story-label">Test / Open Source AI</p>
+            <h3><a href="https://github.com/vllm-project/vllm/releases/tag/v0.36.0" rel="noopener noreferrer">vLLM v0.36.0</a></h3>
+            <p class="story-summary">This is a major release, with many commits and contributors, focusing on new models, multimodal support, attention and KV cache optimizations, speculative decoding, and performance improvements on multiple NVIDIA/AMD/Intel hardware platforms.</p>
+            <p class="source-line">vLLM Releases</p>
+          </div>
+        </article>
+        <article class="update">
+          <div class="update-content">
             <p class="story-label">Test / Research Papers</p>
-            <h3><a href="https://arxiv.org/abs/2612.39703v1" rel="noopener noreferrer">EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback</a></h3>
-            <p class="story-summary">EditRL adapts coding agents to proprietary codebase editing tasks through static analysis and execution feedback, increasing the share of edits that pass both static and dynamic checks.</p>
+            <h3><a href="https://arxiv.org/abs/2612.41368v1" rel="noopener noreferrer">RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents</a></h3>
+            <p class="story-summary">RSI-Galaxy proposes a recursive self-improvement framework for general agents, covering harness evolution, scaled task/service sets, and training-time internalization, and reports gains across multiple benchmarks.</p>
             <p class="source-line">arXiv AI Research</p>
           </div>
         </article>
         <article class="update">
           <div class="update-content">
             <p class="story-label">Test / Research Papers</p>
-            <h3><a href="https://arxiv.org/abs/2612.39625v1" rel="noopener noreferrer">Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence</a></h3>
-            <p class="story-summary">Agent-Venus proposes an MoE agent family that balances capability and safety, improving safety boundaries and task performance through recursive self-improvement, counterfactual control, and multi-stage post-training.</p>
+            <h3><a href="https://arxiv.org/abs/2612.41292v1" rel="noopener noreferrer">Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents</a></h3>
+            <p class="story-summary">ClinEvolve achieves recursive self-improvement for clinical AI agents through safety gating and version archiving, and reduces treatment-guideline errors for patients with acute abdomen.</p>
             <p class="source-line">arXiv AI Research</p>
           </div>
         </article></div>
@@ -60,7 +68,7 @@
       
     <section class="section actions" aria-labelledby="actions-title">
       <h2 id="actions-title">Recommended actions</h2>
-      <div class="action-list"><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: whether the method can be incorporated into enterprises&#x27; routine training/fine-tuning workflows for code agents.</p></article><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: whether its safety metrics can hold up in external environments and real-world tasks.</p></article></div>
+      <div class="action-list"><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Verification focus: subsequent performance regressions related to this release, hardware compatibility stability, and the practical availability of the new model on different accelerator backends.</p></article><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Verification focus: focus on its reproducibility, task coverage quality, and whether the benefits after internalization can hold across more real-world workflows.</p></article></div>
     </section>
     </article></main>
   <footer class="site-footer">
