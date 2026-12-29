@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="Management should prioritize putting agent access control, model fallback plans, and accountability mechanisms into standards for AI production environments.">
-  <title>KANE AI Newspaper - 2026-12-28</title>
+  <meta name="description" content="The signal to enterprise executives is clear: over the next 6-12 months, AI budgets should not go only to larger models or more agents, but should prioritize the governance layer, evaluation layer, identity and permissions, inference acceleration, long-context selection, and production rollback capabilities. Teams that can reduce agent risk, cost, and latency together will be able to reach production readiness faster than teams focused only on being “smarter.”">
+  <title>KANE AI Newspaper - 2026-12-29</title>
   <link rel="stylesheet" href="../assets/styles.css">
   <link rel="alternate" hreflang="zh" href="../index.html">
   <script defer src="../assets/language.js"></script>
@@ -24,17 +24,17 @@
     <article class="edition-page">
       <header class="edition-hero">
         <div>
-          <p class="issue-label">2026-12-28</p>
+          <p class="issue-label">2026-12-29</p>
           <h1>Morning AI Briefing</h1>
           <p class="field-label">Key assessment</p>
-          <blockquote>This set of evidence shows that the near-term focus of enterprise AI is not adding more intelligence, but placing agents, models, and system access into an auditable, rollback-capable, and managed framework.</blockquote>
+          <blockquote>This issue is not simply a competition in model capability, but a competition to make AI into a controllable system: whoever can close the loop around memory, evidence, identity, permissions, caching, routing, evaluation, and rollback mechanisms will be closer to scalable deployment.</blockquote>
         </div>
-        <p class="edition-meta"><span>Published</span><strong>18:23</strong></p>
+        <p class="edition-meta"><span>Published</span><strong>15:49</strong></p>
       </header>
       
     <aside class="landscape" aria-labelledby="landscape-title">
       <h2 id="landscape-title">Today&#x27;s context</h2>
-      <p>Enterprise AI is converging on identity governance, agent hosting, and model lifecycle management.</p>
+      <p>This issue is dominated by AI system design centered on “controllable, verifiable, and governable” systems: one track turns agents, model access, identity, auditing, and lifecycle management into operational infrastructure on the enterprise side; the other track, on the research side, focuses on long context, recursive self-improvement, training and inference efficiency, and multimodal and robotics collaboration, emphasizing decomposing, constraining, and reusing behavior.</p>
     </aside>
       
     <section class="section updates" id="updates" aria-labelledby="updates-title">
@@ -42,33 +42,33 @@
       <div class="updates-grid">
         <article class="update">
           <div class="update-content">
-            <p class="story-label">Test / Enterprise AI</p>
-            <h3><a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/" rel="noopener noreferrer">Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</a></h3>
-            <p class="story-summary">Amazon Bedrock has launched a preview of Managed Agents for OpenAI, which can run the Codex agent loop as a managed capability, while keeping reasoning and session state in Bedrock and tool execution in a user-controlled computing environment.</p>
-            <p class="source-line">AWS Machine Learning Blog</p>
+            <p class="story-label">Test / Research Papers</p>
+            <h3><a href="https://arxiv.org/abs/2612.45306v1" rel="noopener noreferrer">Don&#x27;t Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions</a></h3>
+            <p class="story-summary">The paper proposes AgentBounds, which prevents LLM agents from carrying out unauthorized actions based on incomplete evidence they selected themselves through independent evidence gathering, task-conditioned authorization, and uncertainty-aware execution, and significantly reduces unauthorized actions in scenarios such as refunds.</p>
+            <p class="source-line">arXiv AI Research</p>
+          </div>
+        </article>
+        <article class="update">
+          <div class="update-content">
+            <p class="story-label">Test / Research Papers</p>
+            <h3><a href="https://arxiv.org/abs/2612.45280v1" rel="noopener noreferrer">The Cost of Autonomy for AI Agents with Hidden Errors</a></h3>
+            <p class="story-summary">The paper studies how highly autonomous agents can control the overall harm budget when hidden errors exist, gives a lower bound showing that continuous random audits are necessary, and demonstrates experimentally that a simple fixed threshold will significantly exceed the budget on harder tasks.</p>
+            <p class="source-line">arXiv AI Research</p>
           </div>
         </article>
         <article class="update">
           <div class="update-content">
             <p class="story-label">Test / Enterprise AI</p>
-            <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/" rel="noopener noreferrer">How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore</a></h3>
-            <p class="story-summary">WEX and AWS Professional Services have jointly built an identity-aware MCP Gateway that provides Okta-authenticated, auditable access to enterprise systems for about 6,500 employees and a growing number of AI agents.</p>
+            <h3><a href="https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/" rel="noopener noreferrer">No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</a></h3>
+            <p class="story-summary">The article introduces short-lived, revocable machine identity in Amazon Bedrock AgentCore for unattended coding agents, and uses the OAuth 2.0 client credentials grant to control model access, solving the problem of agents being unable to complete browser logins on their own.</p>
             <p class="source-line">AWS Machine Learning Blog</p>
-          </div>
-        </article>
-        <article class="update">
-          <div class="update-content">
-            <p class="story-label">Watch / AI Models</p>
-            <h3><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" rel="noopener noreferrer">Dedicated cryptanalysis safeguards for Gemini</a></h3>
-            <p class="story-summary">Gemini has added dedicated cryptanalysis safeguards to strengthen related security protections.</p>
-            <p class="source-line">Google DeepMind Blog</p>
           </div>
         </article></div>
     </section>
       
     <section class="section actions" aria-labelledby="actions-title">
       <h2 id="actions-title">Recommended actions</h2>
-      <div class="action-list"><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: whether the preview becomes generally available, and whether it supports more models or finer-grained session and tool controls.</p></article><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: whether the gateway scales to more systems and agent types, and whether reusable governance patterns emerge.</p></article></div>
+      <div class="action-list"><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: whether it becomes a standard component of agent guardrails, especially in finance, customer service, and high-privilege tool-use scenarios.</p></article><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: whether it affects an enterprise’s auditing and scheduling policies for high-risk agents.</p></article></div>
     </section>
     </article></main>
   <footer class="site-footer">

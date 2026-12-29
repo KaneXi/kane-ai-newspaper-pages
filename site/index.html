@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="管理层应优先把代理访问控制、模型切换预案和责任归属机制纳入 AI 生产环境标准。">
-  <title>KANE AI Newspaper - 2026-12-28</title>
+  <meta name="description" content="对企业高管的信号很明确：未来 6-12 个月，AI 预算不应只投在更大的模型或更多 agent，而应优先投在治理层、评估层、身份与权限、推理加速、长上下文选择、以及生产回退能力上。能把 agent 风险、成本和延迟一起压下来的团队，会比单纯追求“更聪明”的团队更快进入可上线状态。">
+  <title>KANE AI Newspaper - 2026-12-29</title>
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="alternate" hreflang="en" href="en/index.html">
   <script defer src="assets/language.js"></script>
@@ -24,17 +24,17 @@
     <article class="edition-page">
       <header class="edition-hero">
         <div>
-          <p class="issue-label">2026-12-28</p>
+          <p class="issue-label">2026-12-29</p>
           <h1>早间 AI 情报</h1>
           <p class="field-label">核心判断</p>
-          <blockquote>这组证据显示，企业 AI 的近期焦点不是新增更多智能，而是把代理、模型和系统访问放进可审计、可回退、可托管的框架里。</blockquote>
+          <blockquote>这期不是单纯的模型能力竞赛，而是“把 AI 变成可控系统”的竞赛：谁能把记忆、证据、身份、权限、缓存、路由、评估和回退机制做成闭环，谁就更接近可规模化部署。</blockquote>
         </div>
-        <p class="edition-meta"><span>发布时间</span><strong>18:23</strong></p>
+        <p class="edition-meta"><span>发布时间</span><strong>15:49</strong></p>
       </header>
       
     <aside class="landscape" aria-labelledby="landscape-title">
       <h2 id="landscape-title">今日脉络</h2>
-      <p>企业 AI 正在向身份治理、代理托管和模型生命周期管理收敛。</p>
+      <p>本期版面几乎被“可控、可验证、可治理”的AI系统设计占据：一类是在企业侧把 agent、模型访问、身份、审计和生命周期管理做成可运营基础设施；另一类是在研究侧围绕长上下文、递归自我改进、训练/推理效率、以及多模态与机器人协作，强调把行为拆解、约束与复用。</p>
     </aside>
       
     <section class="section updates" id="updates" aria-labelledby="updates-title">
@@ -42,33 +42,33 @@
       <div class="updates-grid">
         <article class="update">
           <div class="update-content">
-            <p class="story-label">Test / Enterprise AI</p>
-            <h3><a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/" rel="noopener noreferrer">Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</a></h3>
-            <p class="story-summary">Amazon Bedrock 推出面向 OpenAI 的 Managed Agents 预览版，可将 Codex agent loop 作为托管能力运行，并把推理与会话状态留在 Bedrock 上、工具执行放在用户控制的计算环境中。</p>
-            <p class="source-line">AWS Machine Learning Blog</p>
+            <p class="story-label">Test / Research Papers</p>
+            <h3><a href="https://arxiv.org/abs/2612.45306v1" rel="noopener noreferrer">Don&#x27;t Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions</a></h3>
+            <p class="story-summary">论文提出 AgentBounds，通过独立证据获取、任务条件授权和不确定性感知执行，防止 LLM agents 依据自己挑选的不完整证据执行越权操作，并在退款等场景中显著降低未授权动作。</p>
+            <p class="source-line">arXiv AI Research</p>
+          </div>
+        </article>
+        <article class="update">
+          <div class="update-content">
+            <p class="story-label">Test / Research Papers</p>
+            <h3><a href="https://arxiv.org/abs/2612.45280v1" rel="noopener noreferrer">The Cost of Autonomy for AI Agents with Hidden Errors</a></h3>
+            <p class="story-summary">论文研究高自治 agent 在存在隐藏错误时如何控制总体伤害预算，给出必须持续随机审计的下界，并在实验中证明简单固定阈值在更难任务上会显著突破预算。</p>
+            <p class="source-line">arXiv AI Research</p>
           </div>
         </article>
         <article class="update">
           <div class="update-content">
             <p class="story-label">Test / Enterprise AI</p>
-            <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/" rel="noopener noreferrer">How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore</a></h3>
-            <p class="story-summary">WEX 与 AWS Professional Services 共建了一个身份感知的 MCP Gateway，为约 6,500 名员工和不断增长的 AI agents 提供经 Okta 认证、可审计的企业系统访问。</p>
+            <h3><a href="https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/" rel="noopener noreferrer">No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</a></h3>
+            <p class="story-summary">文章介绍在 Amazon Bedrock AgentCore 中，为无人值守的 coding agents 提供短期、可撤销的 machine identity，并通过 OAuth 2.0 client credentials grant 受控访问模型，解决 agent 无人完成浏览器登录的问题。</p>
             <p class="source-line">AWS Machine Learning Blog</p>
-          </div>
-        </article>
-        <article class="update">
-          <div class="update-content">
-            <p class="story-label">Watch / AI Models</p>
-            <h3><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" rel="noopener noreferrer">Dedicated cryptanalysis safeguards for Gemini</a></h3>
-            <p class="story-summary">Gemini 增加了专门的 cryptanalysis safeguards，用于强化相关安全防护。</p>
-            <p class="source-line">Google DeepMind Blog</p>
           </div>
         </article></div>
     </section>
       
     <section class="section actions" aria-labelledby="actions-title">
       <h2 id="actions-title">行动建议</h2>
-      <div class="action-list"><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：预览版是否转正，以及是否支持更多模型或更细粒度的会话与工具控制。</p></article><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：该网关是否扩展到更多系统与代理类型，以及是否出现可复用的治理模式。</p></article></div>
+      <div class="action-list"><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：它是否成为 agent guardrail 的标准组件，尤其在财务、客服和高权限工具调用场景。</p></article><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：其是否影响企业对高风险 agent 的审计与调度策略。</p></article></div>
     </section>
     </article></main>
   <footer class="site-footer">
