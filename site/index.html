@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="对企业高管的信号很明确：未来 6-12 个月，AI 预算不应只投在更大的模型或更多 agent，而应优先投在治理层、评估层、身份与权限、推理加速、长上下文选择、以及生产回退能力上。能把 agent 风险、成本和延迟一起压下来的团队，会比单纯追求“更聪明”的团队更快进入可上线状态。">
-  <title>KANE AI Newspaper - 2026-12-29</title>
+  <meta name="description" content="高层信号偏务实：企业不再只问模型能力，而是问如何把 agent 嵌入现有流程、如何授权、如何审计、如何减少人工操作和端到端时延。出现了多个围绕 AWS 的生产化叙事，表明云厂商在 agent 基础设施层继续加深控制力；同时，Re-use Layer 与 governed access 说明组织内部的 AI 资产管理正在成为独立议题。">
+  <title>KANE AI Newspaper - 2026-12-30</title>
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="alternate" hreflang="en" href="en/index.html">
   <script defer src="assets/language.js"></script>
@@ -24,17 +24,17 @@
     <article class="edition-page">
       <header class="edition-hero">
         <div>
-          <p class="issue-label">2026-12-29</p>
+          <p class="issue-label">2026-12-30</p>
           <h1>早间 AI 情报</h1>
           <p class="field-label">核心判断</p>
-          <blockquote>这期不是单纯的模型能力竞赛，而是“把 AI 变成可控系统”的竞赛：谁能把记忆、证据、身份、权限、缓存、路由、评估和回退机制做成闭环，谁就更接近可规模化部署。</blockquote>
+          <blockquote>本期最强烈的版面信号是“agent 进入治理与规模化阶段”。</blockquote>
         </div>
-        <p class="edition-meta"><span>发布时间</span><strong>15:49</strong></p>
+        <p class="edition-meta"><span>发布时间</span><strong>15:16</strong></p>
       </header>
       
     <aside class="landscape" aria-labelledby="landscape-title">
       <h2 id="landscape-title">今日脉络</h2>
-      <p>本期版面几乎被“可控、可验证、可治理”的AI系统设计占据：一类是在企业侧把 agent、模型访问、身份、审计和生命周期管理做成可运营基础设施；另一类是在研究侧围绕长上下文、递归自我改进、训练/推理效率、以及多模态与机器人协作，强调把行为拆解、约束与复用。</p>
+      <p>Agent 工程化、长上下文与推理效率、以及可治理部署成为共同主轴</p>
     </aside>
       
     <section class="section updates" id="updates" aria-labelledby="updates-title">
@@ -43,24 +43,24 @@
         <article class="update">
           <div class="update-content">
             <p class="story-label">Test / Research Papers</p>
-            <h3><a href="https://arxiv.org/abs/2612.45306v1" rel="noopener noreferrer">Don&#x27;t Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions</a></h3>
-            <p class="story-summary">论文提出 AgentBounds，通过独立证据获取、任务条件授权和不确定性感知执行，防止 LLM agents 依据自己挑选的不完整证据执行越权操作，并在退款等场景中显著降低未授权动作。</p>
-            <p class="source-line">arXiv AI Research</p>
-          </div>
-        </article>
-        <article class="update">
-          <div class="update-content">
-            <p class="story-label">Test / Research Papers</p>
-            <h3><a href="https://arxiv.org/abs/2612.45280v1" rel="noopener noreferrer">The Cost of Autonomy for AI Agents with Hidden Errors</a></h3>
-            <p class="story-summary">论文研究高自治 agent 在存在隐藏错误时如何控制总体伤害预算，给出必须持续随机审计的下界，并在实验中证明简单固定阈值在更难任务上会显著突破预算。</p>
+            <h3><a href="https://arxiv.org/abs/2612.47041v1" rel="noopener noreferrer">ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090</a></h3>
+            <p class="story-summary">ZeroLattice 声称可在单张 32 GB RTX 5090 上运行 95B 语言模型并支持 2M context，通过混合精度压缩、KV 压缩、两流执行和 compressed speculative drafter 实现高吞吐与长上下文驻留。</p>
             <p class="source-line">arXiv AI Research</p>
           </div>
         </article>
         <article class="update">
           <div class="update-content">
             <p class="story-label">Test / Enterprise AI</p>
-            <h3><a href="https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/" rel="noopener noreferrer">No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</a></h3>
-            <p class="story-summary">文章介绍在 Amazon Bedrock AgentCore 中，为无人值守的 coding agents 提供短期、可撤销的 machine identity，并通过 OAuth 2.0 client credentials grant 受控访问模型，解决 agent 无人完成浏览器登录的问题。</p>
+            <h3><a href="https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/" rel="noopener noreferrer">Dropbox transforms product launch process with AWS Quick</a></h3>
+            <p class="story-summary">Dropbox 用 AWS Quick 把产品发布准备流程自动化，将原本约 40 小时的人工整理压缩为由 AI pipeline 驱动的发布就绪内容编排平台，且由非技术团队可直接维护。</p>
+            <p class="source-line">AWS Machine Learning Blog</p>
+          </div>
+        </article>
+        <article class="update">
+          <div class="update-content">
+            <p class="story-label">Test / Enterprise AI</p>
+            <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/" rel="noopener noreferrer">How Senpex built a logistics MCP server on Amazon Bedrock AgentCore</a></h3>
+            <p class="story-summary">Senpex 将物流调度做成基于 Amazon Bedrock AgentCore 的自助式 logistics agent，调度员可用自然语言查询实时运营数据，并自动生成司机绩效报告。</p>
             <p class="source-line">AWS Machine Learning Blog</p>
           </div>
         </article></div>
@@ -68,7 +68,7 @@
       
     <section class="section actions" aria-labelledby="actions-title">
       <h2 id="actions-title">行动建议</h2>
-      <div class="action-list"><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：它是否成为 agent guardrail 的标准组件，尤其在财务、客服和高权限工具调用场景。</p></article><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：其是否影响企业对高风险 agent 的审计与调度策略。</p></article></div>
+      <div class="action-list"><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：重点验证其真实显存占用、吞吐和长上下文稳定性是否可复现。</p></article><article class="action"><strong>优先测试</strong><p>在隔离环境测试。验证重点：其是否扩展到更复杂的审批链、版本控制和跨部门协作场景。</p></article></div>
     </section>
     </article></main>
   <footer class="site-footer">
