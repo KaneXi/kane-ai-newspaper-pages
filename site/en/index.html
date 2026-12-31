@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="The high-level signal is pragmatic: enterprises are no longer only asking what models can do, but how to embed agents into existing workflows, how to authorize them, how to audit them, and how to reduce manual operations and end-to-end latency. Multiple production narratives centered on AWS suggest cloud vendors are further deepening their control at the agent infrastructure layer; meanwhile, Re-use Layer and governed access indicate that internal AI asset management is becoming an independent topic.">
-  <title>KANE AI Newspaper - 2026-12-30</title>
+  <meta name="description" content="Management should watch two directly actionable signals: first, the AWS ecosystem is pushing generative AI toward deliverable enterprise workflows and operations integration; second, multiple studies show that foundational capabilities such as long context, KV cache, routing, editing, and alignment are entering an engineering-controllable stage, indicating that enterprise adoption barriers are falling.">
+  <title>KANE AI Newspaper - 2026-12-31</title>
   <link rel="stylesheet" href="../assets/styles.css">
   <link rel="alternate" hreflang="zh" href="../index.html">
   <script defer src="../assets/language.js"></script>
@@ -24,17 +24,17 @@
     <article class="edition-page">
       <header class="edition-hero">
         <div>
-          <p class="issue-label">2026-12-30</p>
+          <p class="issue-label">2026-12-31</p>
           <h1>Morning AI Briefing</h1>
           <p class="field-label">Key assessment</p>
-          <blockquote>The strongest layout signal in this issue is that &quot;agents are entering the governance and scaling stage.&quot;</blockquote>
+          <blockquote>This issue is not a wave of new model releases, but an improvement in the engineering control plane: enterprises are connecting agents to real business workflows, while research is addressing deployment pain points such as long context, inference acceleration, editing stability, auditing, and verification.</blockquote>
         </div>
-        <p class="edition-meta"><span>Published</span><strong>15:16</strong></p>
+        <p class="edition-meta"><span>Published</span><strong>15:33</strong></p>
       </header>
       
     <aside class="landscape" aria-labelledby="landscape-title">
       <h2 id="landscape-title">Today&#x27;s context</h2>
-      <p>Agent engineering, long context and inference efficiency, and governable deployment have become the shared focus.</p>
+      <p>Agent workflow deployment and LLM infrastructure engineering</p>
     </aside>
       
     <section class="section updates" id="updates" aria-labelledby="updates-title">
@@ -43,24 +43,24 @@
         <article class="update">
           <div class="update-content">
             <p class="story-label">Test / Research Papers</p>
-            <h3><a href="https://arxiv.org/abs/2612.47041v1" rel="noopener noreferrer">ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090</a></h3>
-            <p class="story-summary">ZeroLattice claims it can run a 95B language model on a single 32 GB RTX 5090 and support 2M context, achieving high throughput and long-context persistence through mixed-precision compression, KV compression, two-stream execution, and a compressed speculative drafter.</p>
+            <h3><a href="https://arxiv.org/abs/2612.49090v1" rel="noopener noreferrer">Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results</a></h3>
+            <p class="story-summary">The paper tests multiple current models’ ability to verify fabricated research result tables and finds that models perform reasonably well at identifying contradictory numbers, but are almost powerless against subtler flaws where the overall table is implausible; even when passing a checklist, they still incorrectly assert that the data are sound.</p>
+            <p class="source-line">arXiv AI Research</p>
+          </div>
+        </article>
+        <article class="update">
+          <div class="update-content">
+            <p class="story-label">Test / Research Papers</p>
+            <h3><a href="https://arxiv.org/abs/2612.49083v1" rel="noopener noreferrer">Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation</a></h3>
+            <p class="story-summary">Meta-Rubrics lets agents discover usable natural-language rubrics from a small number of environment interactions during deployment, then use them for scoring, ranking, and light policy optimization. It outperforms several non-oracle adaptive methods on open-ended tasks.</p>
             <p class="source-line">arXiv AI Research</p>
           </div>
         </article>
         <article class="update">
           <div class="update-content">
             <p class="story-label">Test / Enterprise AI</p>
-            <h3><a href="https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/" rel="noopener noreferrer">Dropbox transforms product launch process with AWS Quick</a></h3>
-            <p class="story-summary">Dropbox used AWS Quick to automate its product launch readiness process, cutting what had been roughly 40 hours of manual preparation into an AI pipeline-driven launch-ready content orchestration platform that nontechnical teams can maintain directly.</p>
-            <p class="source-line">AWS Machine Learning Blog</p>
-          </div>
-        </article>
-        <article class="update">
-          <div class="update-content">
-            <p class="story-label">Test / Enterprise AI</p>
-            <h3><a href="https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/" rel="noopener noreferrer">How Senpex built a logistics MCP server on Amazon Bedrock AgentCore</a></h3>
-            <p class="story-summary">Senpex turned logistics scheduling into a self-service logistics agent based on Amazon Bedrock AgentCore, allowing dispatchers to query real-time operational data in natural language and automatically generate driver performance reports.</p>
+            <h3><a href="https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/" rel="noopener noreferrer">Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters</a></h3>
+            <p class="story-summary">Amazon SageMaker AI inference recommendations can now run on SageMaker HyperPod clusters. Based on your own traffic, they benchmark by adding nodes to the cluster and output prioritized, directly deployable Kubernetes manifests.</p>
             <p class="source-line">AWS Machine Learning Blog</p>
           </div>
         </article></div>
@@ -68,7 +68,7 @@
       
     <section class="section actions" aria-labelledby="actions-title">
       <h2 id="actions-title">Recommended actions</h2>
-      <div class="action-list"><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Verification focus: whether its real VRAM usage, throughput, and long-context stability are reproducible.</p></article><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Verification focus: whether it scales to more complex approval chains, version control, and cross-department collaboration scenarios.</p></article></div>
+      <div class="action-list"><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: whether more reliable table-audit pipelines, structured verification tools, or human-machine division-of-labor workflows emerge.</p></article><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: whether it can reliably generate high-quality rubrics and control bias in more complex long-horizon tasks.</p></article></div>
     </section>
     </article></main>
   <footer class="site-footer">
