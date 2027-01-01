@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="description" content="Management should watch two directly actionable signals: first, the AWS ecosystem is pushing generative AI toward deliverable enterprise workflows and operations integration; second, multiple studies show that foundational capabilities such as long context, KV cache, routing, editing, and alignment are entering an engineering-controllable stage, indicating that enterprise adoption barriers are falling.">
-  <title>KANE AI Newspaper - 2026-12-31</title>
+  <meta name="description" content="The clearest enterprise-side signal is that long context is no longer just about increasing the window size; memory layers, retrieval layers, selection layers, and compression layers are starting to become modular. At the same time, demand for persistent agents across multiple turns, multiple sessions, cross-app, cross-organization, and cross-device settings is rapidly taking shape, and evaluations are also beginning to be rebuilt around security, stability, memory contamination, and post-change residual issues.">
+  <title>KANE AI Newspaper - 2027-01-01</title>
   <link rel="stylesheet" href="../assets/styles.css">
   <link rel="alternate" hreflang="zh" href="../index.html">
   <script defer src="../assets/language.js"></script>
@@ -24,17 +24,17 @@
     <article class="edition-page">
       <header class="edition-hero">
         <div>
-          <p class="issue-label">2026-12-31</p>
+          <p class="issue-label">2027-01-01</p>
           <h1>Morning AI Briefing</h1>
           <p class="field-label">Key assessment</p>
-          <blockquote>This issue is not a wave of new model releases, but an improvement in the engineering control plane: enterprises are connecting agents to real business workflows, while research is addressing deployment pain points such as long context, inference acceleration, editing stability, auditing, and verification.</blockquote>
+          <blockquote>The common trend in this issue is to turn the LLM from a “single-shot reasoner” into a “stateful system component.”</blockquote>
         </div>
-        <p class="edition-meta"><span>Published</span><strong>15:33</strong></p>
+        <p class="edition-meta"><span>Published</span><strong>15:54</strong></p>
       </header>
       
     <aside class="landscape" aria-labelledby="landscape-title">
       <h2 id="landscape-title">Today&#x27;s context</h2>
-      <p>Agent workflow deployment and LLM infrastructure engineering</p>
+      <p>This issue is almost dominated by four threads: agent / memory / world model / continual learning / evaluation. The core is not a leap in single-model capability, but a systematic engineering push around long context, persistent memory, verifiable learning, and evaluation methodology; it also shows several deployment-oriented works for robotics, healthcare, enterprise workflows, and multimodal personal assistants.</p>
     </aside>
       
     <section class="section updates" id="updates" aria-labelledby="updates-title">
@@ -43,32 +43,24 @@
         <article class="update">
           <div class="update-content">
             <p class="story-label">Test / Research Papers</p>
-            <h3><a href="https://arxiv.org/abs/2612.49090v1" rel="noopener noreferrer">Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results</a></h3>
-            <p class="story-summary">The paper tests multiple current models’ ability to verify fabricated research result tables and finds that models perform reasonably well at identifying contradictory numbers, but are almost powerless against subtler flaws where the overall table is implausible; even when passing a checklist, they still incorrectly assert that the data are sound.</p>
+            <h3><a href="https://arxiv.org/abs/2612.51073v1" rel="noopener noreferrer">PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments</a></h3>
+            <p class="story-summary">PersonalOSWorld is a real-computer benchmark for evaluating persistent personal agents, covering cross-app, multi-session tasks with realistic user simulation and authorization/security constraints. Experiments show that even the strongest systems perform well on subtasks, but overall full-task success remains clearly low.</p>
             <p class="source-line">arXiv AI Research</p>
           </div>
         </article>
         <article class="update">
           <div class="update-content">
             <p class="story-label">Test / Research Papers</p>
-            <h3><a href="https://arxiv.org/abs/2612.49083v1" rel="noopener noreferrer">Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation</a></h3>
-            <p class="story-summary">Meta-Rubrics lets agents discover usable natural-language rubrics from a small number of environment interactions during deployment, then use them for scoring, ranking, and light policy optimization. It outperforms several non-oracle adaptive methods on open-ended tasks.</p>
+            <h3><a href="https://arxiv.org/abs/2612.51130v1" rel="noopener noreferrer">Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning</a></h3>
+            <p class="story-summary">Proposes Sapience, a long-context and continual-learning architecture composed of a replaceable transformer reader plus persistent, versioned storage. The system supports long inputs, version changes, and multi-turn memory through fact extraction, selection, and revision records, and achieves higher accuracy or lower forgetting on multiple tasks with far fewer tokens than the original long window.</p>
             <p class="source-line">arXiv AI Research</p>
-          </div>
-        </article>
-        <article class="update">
-          <div class="update-content">
-            <p class="story-label">Test / Enterprise AI</p>
-            <h3><a href="https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/" rel="noopener noreferrer">Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters</a></h3>
-            <p class="story-summary">Amazon SageMaker AI inference recommendations can now run on SageMaker HyperPod clusters. Based on your own traffic, they benchmark by adding nodes to the cluster and output prioritized, directly deployable Kubernetes manifests.</p>
-            <p class="source-line">AWS Machine Learning Blog</p>
           </div>
         </article></div>
     </section>
       
     <section class="section actions" aria-labelledby="actions-title">
       <h2 id="actions-title">Recommended actions</h2>
-      <div class="action-list"><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: whether more reliable table-audit pipelines, structured verification tools, or human-machine division-of-labor workflows emerge.</p></article><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Validation focus: whether it can reliably generate high-quality rubrics and control bias in more complex long-horizon tasks.</p></article></div>
+      <div class="action-list"><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Verification focus: whether this benchmark will become the de facto standard for persistent agents, and whether it will drive stronger security, memory, and recovery mechanisms.</p></article><article class="action"><strong>Test first</strong><p>Test in an isolated environment. Verification focus: whether it is worth continuing to watch its storage format, version-selection strategy, and whether it can integrate stably with existing RAG/agent stacks and scale up.</p></article></div>
     </section>
     </article></main>
   <footer class="site-footer">
